@@ -11,6 +11,7 @@
 // @match       *://*.iqiyi.com/*
 // @match       *://*.iq.com/*
 // @match       *://v.youku.com/*
+// @match       *://v-wb.youku.com/*
 // @match       *://live.bilibili.com/*
 // @match       *://ke.qq.com/course/*
 // @match       *://*.yuque.com/*
@@ -52,7 +53,7 @@
     style: ".username_mask_cover[style]{display:none!important}"
   } ], site$2 = [ "\u817e\u8baf\u89c6\u9891\u64ad\u653e\u9875\uff08\u53f3\u4e0a\u89d2 logo\u3001\u6682\u505c\u65f6\u7684\u5f39\u7a97\u5e7f\u544a\uff09", "v.qq.com", {
     style: "txpdiv.txp-watermark{opacity:0!important}[data-role=creative-player-pause-layer]{display:none!important}"
-  } ], site$1 = [ "\u4f18\u9177\u89c6\u9891\u64ad\u653e\u9875\uff08\u53f3\u4e0a\u89d2 logo\u3001\u6682\u505c\u65f6\u7684\u5f39\u7a97\u5e7f\u544a\uff09", "v.youku.com", {
+  } ], site$1 = [ "\u4f18\u9177\u89c6\u9891\u64ad\u653e\u9875\uff08\u53f3\u4e0a\u89d2 logo\u3001\u6682\u505c\u65f6\u7684\u5f39\u7a97\u5e7f\u544a\uff09", /^v(-wb)?\.youku\.com$/, {
     style: "watermark-layer{opacity:0!important}#youku-pause-container{display:none!important}"
   } ], site = [ "\u8bed\u96c0", "yuque.com", {
     style: "#main>div.wm{display:none!important}"
